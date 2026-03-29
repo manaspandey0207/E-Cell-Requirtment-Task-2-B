@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    
+    <title>Number Guessing Game</title>
+
+    <link rel = "stylesheet" href = "style.CSS">
+
+</head>
+
+<body class = "Page">
+    <div class = "Page_Div">
+
+
+        <section>
+        <header><h1 class = "Top_Heading"> <b> <u> Number Guessing Game </u> </b> </h1></header>
+
+        <p class = "txt">Hi!! <b> Welcome to my Number Guessing game </b>, to play enter the number below</p>
+        </section>
+
+        <section>
+        <article>
+        <p class = "txt">The rules are as follows : -</p>
+
+        <p>
+            <ul>
+                <li class = "txt">The Number to be guessed is between <i>0</i> and <i>100</i></li>
+
+                <li class = "txt">Write the number and then Press <i><u>Enter</u></i></li>
+
+
+
+                <li class = "txt"> The hints will be as follows and will be shown in the console: -
+                    <ul>
+                        <li class = "txt"> If the guessed number is less than the actual number than it will show - "<b><i>Try Higher</i></b>"</li>
+
+                        <li class = "txt">If the guessed Number is higher than the actual number than it will show - "<b><i>Try Lower</i></b>"</li>
+
+                        <li class = "txt">
+                            If the guessed Number is the Actual Number than it will show - "<b><i>Congratulations You Won</i></b>"
+                        </li>
+
+                        <li class = "txt">To restart the Game Reload the page</li>
+                    </ul>
+                </li>
+            </ul>
+        </p>
+        </article>
+        </section>
+
+        <main>
+        <p class = "txt">
+            Press " <b><u><i> >Start Game< </i></u><b> " to start Playing, when you Start Choose the Number of turns (between 1 and 100) you would like to have in the game. <b> HAVE A GOOD TIME </b></p>
+
+        </p>
+
+        <div class = "container">
+
+                <form id = "form">
+                <input type  = "number" id = "guess" placeholder="Enter your Number" required>
+                <button type="submit">SUBMMIT!!</button>
+                </form>
+
+                <p id = "hint" class = "txt"></p>
+
+            
+
+            <script src = "script.js" class = "txt"></script>
+
+        </div>
+
+        <p class = "txt"> Thank you For Playing Our Game Have a Good Day, hope you had a good time. </p>
+
+        
+    </main>
+    </div>
+    
+</body>
+</html>

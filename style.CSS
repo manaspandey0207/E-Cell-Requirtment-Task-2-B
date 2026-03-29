@@ -1,0 +1,40 @@
+.Page {
+
+    background-color: rgb(234, 234, 234);
+    border: 5px;
+    padding: 5px;
+    margin: 5px;
+}
+
+.Page_Div {
+
+    background-color: rgb(18, 18, 18);
+    border: 15px;
+    padding: 10px;
+
+}
+
+.Top_Heading {
+
+    text-align: center;
+    color: rgb(57, 225, 20);
+
+}
+
+.txt {
+
+    color: rgb(57, 225, 20);
+}
+
+.container {
+
+    display: grid;
+    place-items: center;
+    height: 40px;
+}
+
+.button {
+
+    text-align: center;
+}
+
